@@ -1,0 +1,8 @@
+/home/adminlocal/splinart/worktree/add-pixi/.build/CMakeFiles/splinart.dir
+/home/adminlocal/splinart/worktree/add-pixi/.build/CMakeFiles/splinart-cpp.dir
+/home/adminlocal/splinart/worktree/add-pixi/.build/CMakeFiles/edit_cache.dir
+/home/adminlocal/splinart/worktree/add-pixi/.build/CMakeFiles/rebuild_cache.dir
+/home/adminlocal/splinart/worktree/add-pixi/.build/CMakeFiles/list_install_components.dir
+/home/adminlocal/splinart/worktree/add-pixi/.build/CMakeFiles/install.dir
+/home/adminlocal/splinart/worktree/add-pixi/.build/CMakeFiles/install/local.dir
+/home/adminlocal/splinart/worktree/add-pixi/.build/CMakeFiles/install/strip.dir

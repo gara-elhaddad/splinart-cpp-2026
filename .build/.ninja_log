@@ -1,0 +1,5 @@
+# ninja log v7
+0	3330	1796900160173707951	CMakeFiles/splinart.dir/src/shapes.cpp.o	ce66665124d51a6d
+3330	3338	1796900163501675947	libsplinart.a	581320442dfbfb9b
+0	17941	1796900160173707951	CMakeFiles/splinart-cpp.dir/src/command_line.cpp.o	7f2a581ff019737c
+17941	18208	1796900178113535629	splinart-cpp	ffe5c394ba7d7cb6
