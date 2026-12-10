@@ -23,7 +23,8 @@ cli11 = ">=2.7.2,<3"
 gtest = ">=1.18.0,<2"
 
 [feature.test.tasks]
-
+build = { depends-on = ["configure", "build_ninja"] }
+start = { cmd = ".build/splinart-cpp", depends-on = ["build"] }
 [environments]
 default = { solve-group = "default" }
 test = { features = ["test"], solve-group = "default" }
