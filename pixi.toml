@@ -30,3 +30,7 @@ test = { cmd = ".build/tests/test_splinart", depends-on = ["build_test"] }
 [environments]
 default = { solve-group = "default" }
 test = { features = ["test"], solve-group = "default" }
+[shell]
+change-ps1 = false
+force-activate = true
+source-completion-scripts = false
