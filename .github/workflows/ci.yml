@@ -12,8 +12,7 @@ jobs:
           pixi-version: v0.66.0
 
           cache: true
-          auth-host: prefix.dev
-          auth-token: ${{ secrets.PREFIX_DEV_TOKEN }}
+          
      
       - run: pixi run -e test test
       
