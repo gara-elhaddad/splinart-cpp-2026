@@ -1,12 +1,14 @@
 name: 'Lint PR'
 
 on:
+  workflow_dispatch:
   pull_request:
     types:
       - opened
       - reopened
       - edited
       # - synchronize (if you use required Actions)
+
 
 jobs:
   main:
