@@ -25,6 +25,11 @@ gtest = ">=1.18.0,<2"
 [feature.test.tasks]
 build = { depends-on = ["configure", "build_ninja"] }
 start = { cmd = ".build/splinart-cpp", depends-on = ["build"] }
+
+[feature.lint.dependencies]
+pre-commit = ">=4.7.0,<5"
+cppcheck = ">=2.22.0,<3"
 [environments]
 default = { solve-group = "default" }
 test = { features = ["test"], solve-group = "default" }
+lint = { features = ["lint"], solve-group = "default" }
